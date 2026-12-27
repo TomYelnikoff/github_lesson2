@@ -16,3 +16,7 @@ Tasks are stored in `tasks.db` in this folder. The server listens only on this c
 For a single-server build, run `npm run build`, start `python server.py`, and open http://127.0.0.1:8000.
 
 Run the API tests with `python -m unittest`.
+For the pytest unit tests, install the development dependencies with
+`python -m pip install -r requirements-dev.txt`, then run `python -m pytest -v tests`.
+
+The GitHub Actions CI workflow runs the Python tests and builds the frontend on pushes to `main`.

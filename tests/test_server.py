@@ -8,7 +8,6 @@ from server import MAX_BODY_SIZE, TaskHandler
 
 @pytest.fixture
 def handler():
-def handler():
     instance = object.__new__(TaskHandler)
     instance.database = "unused.db"
     instance.respond_json = Mock()

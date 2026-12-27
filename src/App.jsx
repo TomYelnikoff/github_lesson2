@@ -107,7 +107,7 @@ export default function App() {
         <section className="task-panel" aria-labelledby="list-heading">
           <div className="panel-heading">
             <div>
-              <h2 id="list-heading">Your tasks</h2>
+              <h2 id="list-heading">Alex's tasks</h2>
               <p aria-live="polite">
                 {loading ? 'Loading your list...' : loadFailed ? 'Your list is unavailable.' : `${remainingCount} ${remainingCount === 1 ? 'task' : 'tasks'} left to do`}
               </p>
